@@ -5,17 +5,18 @@ import (
 )
 
 func main() {
-	// colors := map[string]string{
-	// 	"red":  "#FF0000",
-	// 	"ruby": "#E0115F",
-	// }
+	colors := map[string]string{
+		"red":   "#FF0000",
+		"ruby":  "#E0115F",
+		"white": "#ffffff",
+	}
 
-	// var colors map[string]string
+	fmt.Println(colors)
+	printMap(colors)
+}
 
-	colors := make(map[string]string)
-	colors["white"] = "#ffffff"
-	colors["red"] = "#FF0000"
-	fmt.Println(colors)
-	delete(colors, "red")
-	fmt.Println(colors)
+func printMap(c map[string]string) {
+	for color, hex := range c {
+		fmt.Println("Hex code for", color, "is", hex)
+	}
 }
